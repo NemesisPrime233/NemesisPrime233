@@ -1,3 +1,9 @@
+
+
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Muhtasim Tashrif - GitHub Banner">
+</p>
+
 # Hi there, I'm Muhtasim Tashrif 👋
 
 ### CSE Undergraduate | Backend Developer | Software Engineering Enthusiast
@@ -72,26 +78,27 @@ I enjoy developing backend systems, working with databases, solving programming 
 
 ---
 
-### 🌐 Connect With Me
+
+<h3 align="left">🌐 Connect With Me</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
   </a>
-  <a href="https://fb.com/muhtasim.tashrif.9" target="_blank">
+  <a href="https://fb.com/muhtasim.tashrif.9" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/facebook/0866FF" width="40" />
   </a>
-  <a href="https://instagram.com/its_nemesis.exe" target="_blank">
+  <a href="https://instagram.com/its_nemesis.exe" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" />
   </a>
-  <a href="https://www.leetcode.com/nemesisprime233" target="_blank">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="40" />
+  <a href="https://www.hackerrank.com/@muhtasim_tashri1" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/hackerrank/2EC866" width="40" />
   </a>
-  <a href="https://codeforces.com/profile/nemesis870" target="_blank">
+  <a href="https://codeforces.com/profile/nemesis870" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="40" />
   </a>
-  <a href="https://www.hackerrank.com/@muhtasim_tashri1" target="_blank">
-    <img src="https://cdn.simpleicons.org/hackerrank/2EC866" width="40" />
+  <a href="https://leetcode.com/nemesisprime233" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="40" />
   </a>
 </p>
 
